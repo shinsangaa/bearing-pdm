@@ -53,3 +53,6 @@ models/*
 *.key
 *.pem
 .streamlit/secrets.toml
+
+bearing_pdm_demo.*
+_demo_video_tmp/
